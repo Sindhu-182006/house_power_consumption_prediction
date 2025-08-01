@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+plotly
+prophet
+python-dotenv
+google-generativeai
+python-dotenv
